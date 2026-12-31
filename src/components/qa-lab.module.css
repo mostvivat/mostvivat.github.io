@@ -1,0 +1,272 @@
+.lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(21rem, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  color: var(--text);
+}
+
+.examples,
+.demo {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+.examples {
+  container-type: inline-size;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  padding: 0 1.25rem;
+}
+
+.tabs button,
+.switch,
+.run {
+  font-size: 0.875rem;
+  font-weight: 550;
+  cursor: pointer;
+  min-height: 2.75rem;
+}
+
+.tabs button {
+  padding: 1rem 0.35rem;
+  color: var(--muted);
+}
+
+.tabs button:hover {
+  color: var(--text);
+}
+
+.tabs [aria-selected="true"] {
+  color: var(--accent);
+  box-shadow: inset 0 -2px var(--accent);
+}
+
+.panel,
+.demo {
+  padding: clamp(1.125rem, 2.3vw, 1.75rem);
+  border-radius: 1rem;
+}
+
+.lab h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+}
+
+.demo h3 svg,
+.keyword {
+  color: var(--accent);
+}
+
+.lab p {
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.snippet,
+.totals {
+  margin-top: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--bg);
+}
+
+.snippet {
+  padding: 1.125rem;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.snippet code {
+  font-family: var(--mono), monospace;
+}
+
+.string,
+.pass {
+  color: var(--positive);
+}
+
+.fail {
+  color: var(--negative);
+}
+
+.details {
+  margin-top: 1.25rem;
+}
+
+.details > div {
+  border-top: 1px solid var(--border);
+  padding: 0.75rem 0;
+  display: grid;
+  grid-template-columns: 6.25rem 1fr;
+  gap: 0.5rem;
+  line-height: 1.55;
+}
+
+.details dt {
+  font-weight: 550;
+}
+
+.details dd {
+  color: var(--muted);
+}
+
+.totals {
+  padding: 0.5rem 1rem;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.totals > div,
+.report,
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.totals > div {
+  padding-block: 0.5rem;
+  color: var(--muted);
+}
+
+.totals > div:last-child {
+  color: var(--text);
+  border-top: 1px solid var(--border);
+  font-weight: 600;
+  margin-top: 0.25rem;
+  padding-top: 0.75rem;
+}
+
+.totals dd {
+  margin-left: auto;
+  text-align: right;
+}
+
+.totals dd span {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.totals dt,
+.report a,
+.run {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.switch {
+  width: 100%;
+  margin-block: 0.5rem;
+}
+
+.switch span {
+  background: var(--muted);
+  padding: 3px;
+  width: 2.25rem;
+  border-radius: 1rem;
+}
+
+.switch span::after {
+  content: "";
+  display: block;
+  background: var(--bg);
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 50%;
+}
+
+.switch[aria-checked="true"] span {
+  background: var(--accent);
+}
+
+.switch[aria-checked="true"] span::after {
+  transform: translateX(calc(1.375rem - 6px));
+}
+
+.run {
+  background: var(--accent);
+  color: var(--bg);
+  justify-content: center;
+  width: 100%;
+  border-radius: 0.625rem;
+  font-weight: 650;
+}
+
+.run:hover {
+  background: color-mix(in srgb, var(--accent) 85%, var(--text));
+}
+
+.report {
+  font-size: 0.875rem;
+  font-weight: 550;
+}
+
+.report a {
+  min-height: 2.75rem;
+  color: var(--accent);
+}
+
+.report a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .switch span::after {
+    transition: transform 160ms ease-out;
+  }
+
+  .run,
+  .switch span,
+  .tabs button {
+    transition: background-color 160ms, color 160ms;
+  }
+}
+
+@media (max-width: 56rem) {
+  .lab {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container (max-width: 32rem) {
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 0 0.5rem;
+  }
+
+  .tabs button {
+    padding: 0.5rem 0.125rem;
+  }
+
+  .details > div {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .snippet {
+    padding: 0.875rem;
+    font-size: 0.8125rem;
+  }
+}
