@@ -7,6 +7,7 @@ const profile = `https://github.com/${account}`;
 const destination = new URL("../src/data/github.json", import.meta.url);
 const selected = [
   "Playwright_Automation_Testing",
+  "RobotFramework_Lab",
   "Postman-API-automationexercise",
   "PostAir_Weather_API",
   "Cloud-Mobile-Project-Keptang",

@@ -4,10 +4,11 @@
 
 | Source | Decision |
 | --- | --- |
-| [Profile and README](https://github.com/mostvivat/mostvivat) | Used the testing categories and public LinkedIn URL. Checked the actual automation source where README wording differed. |
+| [Profile and README](https://github.com/mostvivat/mostvivat) | Used the testing categories and tools. Checked the actual automation source where README wording differed. |
 | [Original Pages site](https://github.com/mostvivat/mostvivat.github.io/tree/b3fda5a) | Reviewed the single-page HTML, Bootstrap layout, scripts, project and certification JSON, and existing assets. Reused the owner's unmasked portrait, not the old design, personal details or old résumé. |
 | [React portfolio](https://mostvivat.vercel.app/) | Reviewed the public project and education content and contact email. The outdated student introduction was not reused. |
-| December 2026 CV | Used the latest available résumé for the role dates, employers, education, QA training and technical scope. Retained employer names but excluded private contact details, named customers and internal product names. The original file and Drive link are intentionally not included. |
+| [LinkedIn](https://www.linkedin.com/in/vivatchongsomchit/) | The owner supplied the updated URL. The public excerpt corroborates outsourced banking QA through Apar and manual/API testing. Job titles and dates follow the CV. |
+| December 2026 CV | Used the latest available résumé for the role dates, employers, education, QA training and technical scope. Distinguished employers from on-site clients in the timeline as requested. Excluded private contact details and internal product names. The original file and Drive link are intentionally not included. |
 
 ## Case-study selection
 
@@ -15,6 +16,7 @@ The [project records](../src/data/projects.ts) contain links to the specific rev
 
 - [Playwright Automation Testing](https://github.com/mostvivat/Playwright_Automation_Testing): TypeScript page objects, fixtures, browser and API specs, and CI reporting. The 11 browser and five API checks are declarations, not a pass rate.
 - [Postman API Automation Exercise](https://github.com/mostvivat/Postman-API-automationexercise): 14 saved requests and collection variables. Described as a manual collection, not an automated assertion suite.
+- [Robot Framework Lab](https://github.com/mostvivat/RobotFramework_Lab): CloudNC practice suites. Only the saved May 2023 CSV run supports the two reported passes.
 - [Keptang](https://github.com/mostvivat/Cloud-Mobile-Project-Keptang): team attribution, Rust handler, database operations, API Blueprint and six manual request examples. The regression scenario is a proposal.
 - [PostAir](https://github.com/mostvivat/PostAir_Weather_API): OpenAPI contract and workflow configuration. Identified as a learning demonstration, not a hosted production service.
 - [BuddyBot](https://github.com/mostvivat/Project-Dialogflow-Flutter): Flutter chat interface and Dialogflow response handling. The widget test approach is proposed. No APK, credentials or service configuration are copied.

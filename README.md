@@ -4,7 +4,7 @@
 [![GitHub Pages deployment](https://img.shields.io/github/deployments/mostvivat/mostvivat.github.io/github-pages?label=Pages)](https://github.com/mostvivat/mostvivat.github.io/deployments)
 [![Test report](https://img.shields.io/badge/Playwright-test%20report-7254dd)](./docs/validation.md)
 
-A static portfolio for a Bangkok-based software QA engineer. It pairs six source-linked case studies with an interactive checkout lab, employment history, technical skills, a public résumé and build-time GitHub activity.
+A static portfolio for a Bangkok-based software QA engineer. It pairs seven source-linked case studies with an interactive checkout lab, employment history, technical skills, a public résumé and build-time GitHub activity.
 
 **Target:** [mostvivat.github.io](https://mostvivat.github.io/) · **Review branch:** `develop/qa-portfolio`. The target URL and badges describe GitHub, not the local preview. This branch does not automatically publish on a push, pull request, or merge. The original site is preserved in [legacy](./legacy) and at commit `b3fda5a`.
 

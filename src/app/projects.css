@@ -36,6 +36,7 @@
   background: radial-gradient(ellipse at 28% 70%,color-mix(in srgb,var(--tint) 26%,transparent),transparent 74%),var(--base);
   border-bottom: 1px solid #ffffff0d; color: #dfdfee;
 }
+.robot { --tint: #62e5ee; --base: #08232b; }
 .postman { --tint: #ff6c37; --base: #24110d; }
 .keptang { --tint: #a68aff; --base: #201838; }
 .postair { --tint: #69b9ff; --base: #08172e; }

@@ -9,16 +9,24 @@ export function Experience() {
       <div className="section-head"><h2 id="experience-title">Professional experience</h2></div>
       <div className="experience-grid">
         <div className="timeline">
-          {positions.map(({ company, title, period, responsibilities, methods, technologies, achievements }, i) => (
+          {positions.map(({ company, title, period, clientSite, focus, contributions, methods, technologies }, i) => (
             <details key={period + company} open={i === 0}>
               <summary>
                 <span>{period}</span>
-                <span><strong>{title}</strong>{company}</span>
+                <span><strong>{title}</strong>{company}{clientSite && <span className="block">On-site at {clientSite}</span>}<span className="role-focus">{focus}</span></span>
                 <ChevronDown size={18} />
               </summary>
               <div className="entry">
-                {[...responsibilities, ...achievements].map(point => <p key={point}>{point}</p>)}
-                <div className="tags">{[...methods, ...technologies].map(tag => <span key={tag}>{tag}</span>)}</div>
+                <dl>
+                  {contributions.map(({ area, detail }) => (
+                    <div key={area}><dt>{area}</dt><dd>{detail}</dd></div>
+                  ))}
+                  <div><dt>Testing methods</dt><dd>{methods.join(" · ")}</dd></div>
+                  <div>
+                    <dt>Tools &amp; technologies</dt>
+                    <dd className="tags">{technologies.map(tag => <span key={tag}>{tag}</span>)}</dd>
+                  </div>
+                </dl>
               </div>
             </details>
           ))}
