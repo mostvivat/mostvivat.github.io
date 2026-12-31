@@ -21,8 +21,10 @@
 .timeline summary > svg { margin-top: 5px; }
 .timeline details[open] summary svg { transform: rotate(180deg); }
 .entry { margin: -6px 20px 22px calc(21% + 20px); font-size: 1rem; color: var(--muted); line-height: 1.65; }
-.entry p + p { margin-top: .7rem; }
-.entry .tags { margin-top: 1.1rem; }
+.role-focus { display: block; margin-top: 5px; color: var(--accent); font-size: .85rem; }
+.entry dl { display: grid; gap: 16px; }
+.entry dt { font-weight: 600; color: var(--text); font-size: .94rem; margin-bottom: 3px; }
+.entry .tags { margin-top: 8px; }
 .credential + .credential { margin-top: 16px; }
 .timeline summary > span:first-child { max-width: 100px; text-wrap: pretty; }
 .learning { align-self: start; line-height: 1.5; }

@@ -73,8 +73,9 @@ test("each job on the timeline shows the configured evidence", async ({ portfoli
     const entry = timeline.nth(index);
     await expect(entry.locator("summary")).toContainText(position.company);
     await expect(entry.locator("summary")).toContainText(position.period);
+    if (position.clientSite) await expect(entry.locator("summary")).toContainText(`On-site at ${position.clientSite}`);
     if (!(await entry.evaluate(node => node.hasAttribute("open")))) await entry.locator("summary").click();
-    for (const fact of [...position.responsibilities, ...position.achievements]) {
+    for (const fact of [position.focus, ...position.contributions.flatMap(({ area, detail }) => [area, detail])]) {
       await expect(entry.getByText(fact, { exact: true })).toBeVisible();
     }
   }

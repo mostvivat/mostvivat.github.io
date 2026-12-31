@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { CloudSun, CreditCard, MessageCircleMore, Star, Wallet } from "lucide-react";
-import { siPostman, siReact } from "simple-icons";
+import { siPostman, siReact, siRobotframework } from "simple-icons";
 import { projects, type Project } from "@/data/projects";
 import { getRepo } from "@/lib/github";
 import { profile } from "@/data/profile";
@@ -18,6 +18,15 @@ function Screen({ slug }: { slug: string }) {
         <code>  <b>await</b> expect(quantity)</code>
         <code>    .toHaveText(<i>&quot;1&quot;</i>);</code>
         <code>{"}"});</code>
+      </>;
+    case "robot":
+      return <>
+        <span className="mock-title">findingRobot.robot</span>
+        <code><b>*** Test Cases ***</b></code>
+        <code>Search for robot</code>
+        <code>  <i>Input Text</i>    id=APjFqb    robot</code>
+        <code>  <i>Press Keys</i>    id=APjFqb    ENTER</code>
+        <code>  <i>Page Should Contain Link</i></code>
       </>;
     case "postman":
       return <>
@@ -54,6 +63,7 @@ export function ProjectArt({ slug }: { slug: string }) {
       <div className="art-logo">
         {slug === "playwright" && <Image src="/images/playwright.svg" alt="" width={122} height={122} />}
         {(slug === "postman" || slug === "reactfolio") && <svg viewBox="0 0 24 24"><path fill="currentColor" d={slug === "postman" ? siPostman.path : siReact.path} /></svg>}
+        {slug === "robot" && <svg viewBox="0 0 24 24"><path fill="currentColor" d={siRobotframework.path} /></svg>}
         {slug === "keptang" && <Wallet strokeWidth={1.65} />}
         {slug === "postair" && <CloudSun strokeWidth={1.5} />}
         {slug === "buddybot" && <MessageCircleMore strokeWidth={1.55} />}

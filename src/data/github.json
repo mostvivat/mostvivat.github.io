@@ -12,7 +12,7 @@
       "name": "mostvivat.github.io",
       "language": "HTML",
       "stars": 2,
-      "updatedAt": "2023-10-18T12:26:24Z",
+      "updatedAt": "2026-12-31T13:41:29Z",
       "url": "https://github.com/mostvivat/mostvivat.github.io"
     },
     {
@@ -49,6 +49,13 @@
       "stars": 0,
       "updatedAt": "2024-01-28T11:01:23Z",
       "url": "https://github.com/mostvivat/Project-Dialogflow-Flutter"
+    },
+    {
+      "name": "RobotFramework_Lab",
+      "language": "HTML",
+      "stars": 1,
+      "updatedAt": "2023-09-08T08:31:50Z",
+      "url": "https://github.com/mostvivat/RobotFramework_Lab"
     },
     {
       "name": "Select-Topic-ReactJS-Portfolio",
@@ -1901,8 +1908,8 @@
     },
     {
       "date": "2026-12-31",
-      "level": 0,
-      "count": 0
+      "level": 2,
+      "count": 3
     }
   ]
 }

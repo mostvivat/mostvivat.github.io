@@ -28,6 +28,8 @@ function snapshot(repo: string, revision: string) {
 }
 
 const playwright = snapshot("Playwright_Automation_Testing", "987957a215aaafe8f569dbca0249cc56d5e08ed3");
+const robot = snapshot("RobotFramework_Lab", "eb58e3a2c807b060753806add23ef5fa0784fad5");
+const robotRoot = "robot-demo(CloudNC)";
 const postman = snapshot("Postman-API-automationexercise", "0a6fda6e08a39827e1ba815f80ec5d364b145ee3");
 const keptang = snapshot("Cloud-Mobile-Project-Keptang", "60e61656b461e53c55a363c7df7e5a97979ca280");
 const postair = snapshot("PostAir_Weather_API", "e084f707503ba90f50a34d92cac5de9e8bef50e7");
@@ -85,6 +87,27 @@ export const projects: Project[] = [
       "The importable collection contains 14 requests: 8 for account management and 6 for products and brands.",
     evidence: [
       postman.file("Postman collection", "automationexercise-api.postman_collection.json"),
+    ],
+  },
+  {
+    slug: "robot",
+    repo: robot.repo,
+    title: "Robot Framework Lab",
+    category: "Automation",
+    summary: "One search journey tested with Selenium keywords, CSV data, and Given/When/Then scenarios.",
+    stack: ["Robot Framework", "SeleniumLibrary", "CSVLibrary"],
+    overview: "In this CloudNC practice lab, I used Google Search to compare ways of writing and maintaining browser tests in Robot Framework.",
+    problem: "A search test mixes two concerns: how to drive the browser and which result to expect. Repeating both in every test makes a change to the expected links harder to review.",
+    architecture: "SeleniumLibrary drives Chrome. The suites use setup and teardown hooks, and a separate browser example imports a reusable keyword and its variables from resource files.",
+    contributions: "I practiced four versions of the search checks: direct browser commands, named variables, CSV-backed expectations, and Given/When/Then keywords.",
+    testing: "The CSV suite searches for \u201crobot\u201d and checks for links to Thai Wikipedia and Longdo Dictionary. It checks that each link exists without assuming a particular ranking.",
+    challenge: "The CSV version moves expected URLs out of the test steps, but its second test depends on the first loading the data. I'd move that read into suite setup so either test could run alone.",
+    result: "The saved Robot Framework report from May 20, 2023 records two passes and no failures for the CSV suite. It covers that run only, not all five suites or today's search results.",
+    evidence: [
+      robot.file("CSV search checks", robotRoot + "/tests/browser/findingRobotCSV.robot"),
+      robot.file("Given/When/Then scenarios", robotRoot + "/tests/browser/findingRobotGherkin.robot"),
+      robot.file("Browser keywords", robotRoot + "/resources/browser/keywords.resource"),
+      robot.file("Archived run results (XML)", robotRoot + "/output.xml"),
     ],
   },
   {

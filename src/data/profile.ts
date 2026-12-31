@@ -9,7 +9,7 @@ export const profile = {
   intro: "I’m a QA Engineer specializing in test automation and API testing. I check payment and telecom workflows from the user interface to the database.",
   social: {
     github: "https://github.com/mostvivat",
-    linkedin: "https://www.linkedin.com/in/vivat-chongsomchit-72108a275/",
+    linkedin: "https://www.linkedin.com/in/vivatchongsomchit/",
   },
 };
 
