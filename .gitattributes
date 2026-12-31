@@ -1,0 +1,5 @@
+# Preserve the original HTML blob byte-for-byte (it was committed with CRLF).
+legacy/index.html -text
+*.pdf binary
+*.webp binary
+*.png binary
